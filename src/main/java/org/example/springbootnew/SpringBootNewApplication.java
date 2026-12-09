@@ -12,6 +12,8 @@ public class SpringBootNewApplication {
 
         Dev obj = context.getBean(Dev.class);
         obj.build();
+
+
     }
 
 }
